@@ -2,194 +2,205 @@ media:
   input: public/media
   output: /media
 content:
-  - name: en_index
-    label: English · Home
-    type: file
-    path: src/content/pages/en/index.md
-    fields:
-      - &page-title
-        name: title
-        label: Page title
-        type: string
-        required: true
-      - &en-language
-        name: lang
-        type: string
-        hidden: true
-        default: en
-      - name: section
-        type: string
-        hidden: true
-        default: home
-      - &page-body
-        name: body
-        label: Content
-        type: rich-text
-  - name: en_research
-    label: English · Research
-    type: file
-    path: src/content/pages/en/research.md
-    fields:
-      - *page-title
-      - *en-language
-      - name: section
-        type: string
-        hidden: true
-        default: research
-      - *page-body
-  - name: en_publications
-    label: English · Publications introduction
-    type: file
-    path: src/content/pages/en/publications.md
-    fields:
-      - *page-title
-      - *en-language
-      - name: section
-        type: string
-        hidden: true
-        default: publications
-      - *page-body
-  - name: en_people
-    label: English · People
-    type: file
-    path: src/content/pages/en/people.md
-    fields:
-      - *page-title
-      - *en-language
-      - name: section
-        type: string
-        hidden: true
-        default: people
-      - *page-body
-  - name: en_join
-    label: English · Join us
-    type: file
-    path: src/content/pages/en/join.md
-    fields:
-      - *page-title
-      - *en-language
-      - name: section
-        type: string
-        hidden: true
-        default: join
-      - *page-body
-  - name: en_yu_chen
-    label: English · Yu Chen · biography
-    type: file
-    path: src/content/pages/en/yu-chen.md
-    fields:
-      - *page-title
-      - *en-language
-      - name: section
-        type: string
-        hidden: true
-        default: yu-chen
-      - *page-body
-  - name: en_yong_xiang
-    label: English · Yong Xiang · biography
-    type: file
-    path: src/content/pages/en/yong-xiang.md
-    fields:
-      - *page-title
-      - *en-language
-      - name: section
-        type: string
-        hidden: true
-        default: yong-xiang
-      - *page-body
-  - name: zh_index
-    label: 中文 · Home
-    type: file
-    path: src/content/pages/zh/index.md
-    fields:
-      - *page-title
-      - &zh-language
-        name: lang
-        type: string
-        hidden: true
-        default: zh
-      - name: section
-        type: string
-        hidden: true
-        default: home
-      - *page-body
-  - name: zh_research
-    label: 中文 · Research
-    type: file
-    path: src/content/pages/zh/research.md
-    fields:
-      - *page-title
-      - *zh-language
-      - name: section
-        type: string
-        hidden: true
-        default: research
-      - *page-body
-  - name: zh_publications
-    label: 中文 · Publications introduction
-    type: file
-    path: src/content/pages/zh/publications.md
-    fields:
-      - *page-title
-      - *zh-language
-      - name: section
-        type: string
-        hidden: true
-        default: publications
-      - *page-body
-  - name: zh_people
-    label: 中文 · People
-    type: file
-    path: src/content/pages/zh/people.md
-    fields:
-      - *page-title
-      - *zh-language
-      - name: section
-        type: string
-        hidden: true
-        default: people
-      - *page-body
-  - name: zh_join
-    label: 中文 · Join us
-    type: file
-    path: src/content/pages/zh/join.md
-    fields:
-      - *page-title
-      - *zh-language
-      - name: section
-        type: string
-        hidden: true
-        default: join
-      - *page-body
-  - name: zh_yu_chen
-    label: 中文 · Yu Chen · biography
-    type: file
-    path: src/content/pages/zh/yu-chen.md
-    fields:
-      - *page-title
-      - *zh-language
-      - name: section
-        type: string
-        hidden: true
-        default: yu-chen
-      - *page-body
-  - name: zh_yong_xiang
-    label: 中文 · Yong Xiang · biography
-    type: file
-    path: src/content/pages/zh/yong-xiang.md
-    fields:
-      - *page-title
-      - *zh-language
-      - name: section
-        type: string
-        hidden: true
-        default: yong-xiang
-      - *page-body
+  - name: english
+    label: English
+    type: group
+    items:
+      - name: en_index
+        label: Home
+        type: file
+        path: src/content/pages/en/index.md
+        fields:
+          - &page-title
+            name: title
+            label: Page title
+            type: string
+            required: true
+          - &en-language
+            name: lang
+            type: string
+            hidden: true
+            default: en
+          - name: section
+            type: string
+            hidden: true
+            default: home
+          - &page-body
+            name: body
+            label: Content
+            type: rich-text
+      - name: en_research
+        label: Research
+        type: file
+        path: src/content/pages/en/research.md
+        fields:
+          - *page-title
+          - *en-language
+          - name: section
+            type: string
+            hidden: true
+            default: research
+          - *page-body
+      - name: en_publications
+        label: Publications introduction
+        type: file
+        path: src/content/pages/en/publications.md
+        fields:
+          - *page-title
+          - *en-language
+          - name: section
+            type: string
+            hidden: true
+            default: publications
+          - *page-body
+      - name: en_people
+        label: People
+        type: file
+        path: src/content/pages/en/people.md
+        fields:
+          - *page-title
+          - *en-language
+          - name: section
+            type: string
+            hidden: true
+            default: people
+          - *page-body
+      - name: en_join
+        label: Join us
+        type: file
+        path: src/content/pages/en/join.md
+        fields:
+          - *page-title
+          - *en-language
+          - name: section
+            type: string
+            hidden: true
+            default: join
+          - *page-body
+      - name: en_yu_chen
+        label: Yu Chen · biography
+        type: file
+        path: src/content/pages/en/yu-chen.md
+        fields:
+          - *page-title
+          - *en-language
+          - name: section
+            type: string
+            hidden: true
+            default: yu-chen
+          - *page-body
+      - name: en_yong_xiang
+        label: Yong Xiang · biography
+        type: file
+        path: src/content/pages/en/yong-xiang.md
+        fields:
+          - *page-title
+          - *en-language
+          - name: section
+            type: string
+            hidden: true
+            default: yong-xiang
+          - *page-body
+  - name: chinese
+    label: 中文
+    type: group
+    items:
+      - name: zh_index
+        label: Home
+        type: file
+        path: src/content/pages/zh/index.md
+        fields:
+          - *page-title
+          - &zh-language
+            name: lang
+            type: string
+            hidden: true
+            default: zh
+          - name: section
+            type: string
+            hidden: true
+            default: home
+          - *page-body
+      - name: zh_research
+        label: Research
+        type: file
+        path: src/content/pages/zh/research.md
+        fields:
+          - *page-title
+          - *zh-language
+          - name: section
+            type: string
+            hidden: true
+            default: research
+          - *page-body
+      - name: zh_publications
+        label: Publications introduction
+        type: file
+        path: src/content/pages/zh/publications.md
+        fields:
+          - *page-title
+          - *zh-language
+          - name: section
+            type: string
+            hidden: true
+            default: publications
+          - *page-body
+      - name: zh_people
+        label: People
+        type: file
+        path: src/content/pages/zh/people.md
+        fields:
+          - *page-title
+          - *zh-language
+          - name: section
+            type: string
+            hidden: true
+            default: people
+          - *page-body
+      - name: zh_join
+        label: Join us
+        type: file
+        path: src/content/pages/zh/join.md
+        fields:
+          - *page-title
+          - *zh-language
+          - name: section
+            type: string
+            hidden: true
+            default: join
+          - *page-body
+      - name: zh_yu_chen
+        label: Yu Chen · biography
+        type: file
+        path: src/content/pages/zh/yu-chen.md
+        fields:
+          - *page-title
+          - *zh-language
+          - name: section
+            type: string
+            hidden: true
+            default: yu-chen
+          - *page-body
+      - name: zh_yong_xiang
+        label: Yong Xiang · biography
+        type: file
+        path: src/content/pages/zh/yong-xiang.md
+        fields:
+          - *page-title
+          - *zh-language
+          - name: section
+            type: string
+            hidden: true
+            default: yong-xiang
+          - *page-body
   - name: publications
     label: Publications · shared across languages
     type: collection
     path: src/content/publications
     filename: "{fields.year}-{primary}.md"
+    operations:
+      rename: false
+      delete: false
     view:
       primary: title
       fields:
@@ -203,6 +214,7 @@ content:
     fields:
       - name: title
         label: Paper title
+        description: This record appears on both the English and Chinese publications pages.
         type: string
         required: true
       - name: authors
@@ -223,9 +235,11 @@ content:
         default: 0
       - name: paperUrl
         label: Paper URL (optional)
+        description: Link to the paper or its publisher page. Leave blank if unavailable.
         type: string
       - name: codeUrl
         label: Code URL (optional)
+        description: Link to the paper's code repository or artifact. Leave blank if unavailable.
         type: string
   - name: lab
     label: Lab identity
@@ -234,24 +248,31 @@ content:
     format: json
     fields:
       - name: name
+        label: Lab abbreviation
         type: string
         required: true
       - name: title
+        label: Lab name (English)
         type: string
         required: true
       - name: titleZh
+        label: 实验室名称（中文）
         type: string
         required: true
       - name: department
+        label: Department (English)
         type: string
         required: true
       - name: departmentZh
+        label: 院系名称（中文）
         type: string
         required: true
       - name: university
+        label: University (English)
         type: string
         required: true
       - name: universityZh
+        label: 学校名称（中文）
         type: string
         required: true
   - name: profile

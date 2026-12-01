@@ -3,10 +3,9 @@ title: 首页
 lang: zh
 section: home
 ---
-
 # 操作系统实验室
 
-THU-OSLAB 是[清华大学](https://www.tsinghua.edu.cn/)[计算机科学与技术系](https://www.cs.tsinghua.edu.cn/)的操作系统实验室。我们面向新型硬件与应用负载，研究和构建系统软件，关注性能、可靠性与安全。
+THU-OSLAB 是[清华大学](https://www.tsinghua.edu.cn/)[计算机科学与技术系](https://www.cs.tsinghua.edu.cn/)的操作系统实验室。我们面向新型硬件与应用负载，研究和构建系统软件，关注性能、可靠性与安全性。
 
 ## 研究方向
 
@@ -19,11 +18,11 @@ THU-OSLAB 是[清华大学](https://www.tsinghua.edu.cn/)[计算机科学与技�
 ## 近期工作选摘
 
 - [**SKernel**](/zh/publications/#year-2026) · EuroSys 2026  
-  基于分离式内核架构的大规模安全容器系统。
+基于分离式内核架构的大规模安全容器系统。
 - [**Fork in the Road**](/zh/publications/#year-2025) · OSDI 2025  
-  生产环境中无服务器系统的冷启动延迟分析与优化。
+生产环境中无服务器系统的冷启动延迟分析与优化。
 - [**Skyloft**](/zh/publications/#year-2024) · SOSP 2024  
-  用户态调度框架。
+用户态调度框架。
 
 [全部论文](/zh/publications/)
 

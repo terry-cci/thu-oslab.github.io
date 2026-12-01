@@ -21,7 +21,7 @@ pnpm build         # Generate the static site in dist/
 pnpm preview       # Preview the production build
 ```
 
-Prettier formats Astro, CSS, TypeScript, Markdown, JSON, and YAML. Generated files and the pnpm lockfile are excluded from formatting. Run the formatting check, type check, and build before submitting changes.
+Prettier formats source, documentation, and configuration. Files edited by Pages CMS are excluded from formatting because the CMS writes its own whitespace. Astro still validates the content collections during the build. Run the formatting check, type check, and build before submitting changes.
 
 When a new content page returns 404 during development, restart `pnpm dev` to refresh the content and route caches.
 

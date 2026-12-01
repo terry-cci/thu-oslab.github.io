@@ -1,3 +1,8 @@
 .astro/
 dist/
 pnpm-lock.yaml
+# Pages CMS serializes these files when editors save changes.
+src/content/pages/
+src/content/publications/
+src/data/lab.json
+src/data/yu-chen.json

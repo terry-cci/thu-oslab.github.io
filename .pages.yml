@@ -189,15 +189,17 @@ content:
     label: Publications · shared across languages
     type: collection
     path: src/content/publications
-    filename: "{year}-{primary}"
+    filename: "{fields.year}-{primary}.md"
     view:
       primary: title
       fields:
         - title
         - year
         - venue
-      sort: year
-      order: desc
+      sort: [year]
+      default:
+        sort: year
+        order: desc
     fields:
       - name: title
         label: Paper title

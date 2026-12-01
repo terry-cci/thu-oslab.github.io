@@ -5,7 +5,7 @@ section: home
 ---
 # 操作系统实验室
 
-THU-OSLAB 是[清华大学](https://www.tsinghua.edu.cn/)[计算机科学与技术系](https://www.cs.tsinghua.edu.cn/)的操作系统实验室。我们面向新型硬件与应用负载，研究和构建系统软件，关注性能、可靠性与安全性。
+THU-OSLAB 是[清华大学](https://www.tsinghua.edu.cn/)[计算机科学与技术系](https://www.cs.tsinghua.edu.cn/)的操作系统实验室。我们面向新型硬件与应用负载，研究和构建系统软件，关注性能、可靠性与安全。
 
 ## 研究方向
 
